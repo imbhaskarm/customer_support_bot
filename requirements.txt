@@ -1,0 +1,33 @@
+# Core LangChain stack (pinned as per course requirements)
+langchain==0.2.16
+langchain-community==0.2.16
+langchain-groq==0.1.10
+langchain-huggingface==0.0.3
+faiss-cpu==1.8.0.post1
+sentence-transformers==3.0.1
+torch==2.3.1
+transformers==4.41.2
+numpy==1.26.4
+sqlalchemy==2.0.30
+python-dotenv==1.0.1
+langgraph<0.3
+# API layer
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+pydantic==2.7.4
+
+# Document parsing
+pymupdf==1.24.5
+python-docx==1.1.2
+beautifulsoup4==4.12.3
+
+# Cache and session memory
+redis==5.0.7
+
+# Authentication
+PyJWT==2.8.0
+
+# Evaluation (RAGAS CI gate)
+ragas==0.1.12
+datasets==2.20.0
+httpx==0.27.0
